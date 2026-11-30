@@ -2,7 +2,7 @@
     "ChassisID": "chassisdef_rifleman_RFL-5BT",
     "Description": {
         "Cost": 23460000,
-        "Details": "The Rifleman's 5BT variant features a redesign which will blow you away, as it offers a heavy-duty four ballistic weapons per each arm, with support on both sides of the torso for missles or rockets, for superior firepower.  It doesn't leave any room for energy or support weapons.  It's beefed-up chassis supports up to six jump jets for increased mobility.  This battlemech can be a monster on the field, at least when it comes to firepower.  It also supports additional tonnage, which translates into heavier ballistic weapons and more armor.",
+        "Details": "The Rifleman's 5BT variant features a redesign which will blow you away, as it offers a heavy-duty five ballistic weapons per each arm, with support on both sides of the torso for missles or rockets, for superior firepower.  It doesn't leave any room for energy or support weapons.  It's beefed-up chassis supports up to eight jump jets for increased mobility.  This battlemech can be a monster on the field, at least when it comes to firepower.  It also supports additional tonnage, which translates into heavier ballistic weapons and more armor.",
         "Icon": "uixTxrIcon_rifleman",
         "Id": "mechdef_rifleman_RFL-5BT",
         "Manufacturer": null,

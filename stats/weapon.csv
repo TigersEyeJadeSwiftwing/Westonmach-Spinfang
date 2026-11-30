@@ -31,24 +31,36 @@ Predator AC E-Lgt 3x T2,2,0.31,0.1250,3 0 0.07813,1,33,0,3,99,0,9,3,0,350,750,14
 Predator AC E-Lgt 3x T3,3,0.63,0.1250,6 2 0.08384,1,36,0,4,108,0,12,3,0,350,800,19,0.6500,143415,-1.00,1,0,0,FALSE,AC_Prd_Lgt,long,Ballistic,AC,AC5,AC5,AC5_Ultra,Weakens Target,3x Weapon,WEAKEN_2x3`0.12500,Ballistic,WS,Predator Light Auto Cannon,weapon_ballistic`1`4
 Predator AC E-Lgt 3x T4,4,0.94,0.1250,10 3 0.09124,1,39,0,6,117,0,18,3,0,350,850,25,0.7250,324975,-2.00,1,0,0,FALSE,AC_Prd_Lgt,long,Ballistic,AC,AC5,AC5,AC5_Ultra,Weakens Target,3x Weapon,WEAKEN_2x3`0.16250,Ballistic,WS,Predator Light Auto Cannon,weapon_ballistic_rare`1`3
 Predator AC E-Lgt 3x T5,5,1.25,0.1250,16 6 0.10000,1,42,0,9,126,0,27,3,0,350,900,30,0.8000,625000,-3.00,1,0,0,FALSE,AC_Prd_Lgt,long,Ballistic,AC,AC5,AC5,AC5_Ultra,Weakens Target,3x Weapon,WEAKEN_2x3`0.20000,Ballistic,WS,Predator Light Auto Cannon,weapon_ballistic_rare`1`2
+Predator AC E-Lgt 3x T6,6,1.56,0.1250,24 9 0.10994,1,45,0,12,135,0,36,3,0,350,950,36,0.8750,1061955,-4.00,1,0,0,FALSE,AC_Prd_Lgt,long,Ballistic,AC,AC5,AC5,AC5_Ultra,Weakens Target,3x Weapon,WEAKEN_2x3`0.23750,Ballistic,WS,Predator Light Auto Cannon,
+Predator AC E-Lgt 3x T7,7,1.88,0.1250,34 14 0.12093,1,48,0,15,144,0,45,3,0,350,1000,41,0.9500,1652070,-5.00,1,0,0,FALSE,AC_Prd_Lgt,long,Ballistic,AC,AC5,AC5,AC5_Ultra,Weakens Target,3x Weapon,WEAKEN_2x3`0.27500,Ballistic,WS,Predator Light Auto Cannon,
+Predator AC E-Lgt 3x T8,8,2.19,0.1250,45 18 0.13288,1,51,0,19,153,0,57,3,0,350,1050,47,1.0250,2410015,-6.00,1,0,0,FALSE,AC_Prd_Lgt,long,Ballistic,AC,AC5,AC5,AC5_Ultra,Weakens Target,3x Weapon,WEAKEN_2x3`0.31250,Ballistic,WS,Predator Light Auto Cannon,
 ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 Predator AC F-Med 3x T1,1,1.3,0.1250,4 0 0.10000,1,64,1,14,192,3,42,3,0,175,350,16,0.9000,70000,1.00,1,0,0,FALSE,AC_Prd_Med,medium,Ballistic,AC,AC10,AC10,AC10_Ultra,Weakens Target,3x Weapon,WEAKEN_3x3`0.10000,Ballistic,WS,Predator Medium Auto Cannon,weapon_ballistic`1`6
 Predator AC F-Med 3x T2,2,1.73,0.1250,6 1 0.10625,1,68,2,20,204,6,60,3,0,175,400,25,1.0250,99065,0.00,1,0,0,FALSE,AC_Prd_Med,medium,Ballistic,AC,AC10,AC10,AC10_Ultra,Weakens Target,3x Weapon,WEAKEN_3x3`0.17500,Ballistic,WS,Predator Medium Auto Cannon,weapon_ballistic`1`5
 Predator AC F-Med 3x T3,3,2.15,0.1250,11 3 0.11768,1,72,3,26,216,9,78,3,0,175,450,33,1.1500,234400,-1.00,1,0,0,FALSE,AC_Prd_Med,medium,Ballistic,AC,AC10,AC10,AC10_Ultra,Weakens Target,3x Weapon,WEAKEN_3x3`0.25000,Ballistic,WS,Predator Medium Auto Cannon,weapon_ballistic`1`4
 Predator AC F-Med 3x T4,4,2.58,0.1250,20 6 0.13248,1,76,4,34,228,12,102,3,0,175,500,42,1.2750,523040,-2.00,1,0,0,FALSE,AC_Prd_Med,medium,Ballistic,AC,AC10,AC10,AC10_Ultra,Weakens Target,3x Weapon,WEAKEN_3x3`0.32500,Ballistic,WS,Predator Medium Auto Cannon,weapon_ballistic_rare`1`3
 Predator AC F-Med 3x T5,5,3,0.1250,32 10 0.15000,1,80,5,42,240,15,126,3,0,175,550,50,1.4000,1000000,-3.00,1,0,0,FALSE,AC_Prd_Med,medium,Ballistic,AC,AC10,AC10,AC10_Ultra,Weakens Target,3x Weapon,WEAKEN_3x3`0.40000,Ballistic,WS,Predator Medium Auto Cannon,weapon_ballistic_rare`1`2
+Predator AC F-Med 3x T6,6,3.43,0.1250,48 16 0.16988,1,84,6,51,252,18,153,3,0,175,600,59,1.5250,1694645,-4.00,1,0,0,FALSE,AC_Prd_Med,medium,Ballistic,AC,AC10,AC10,AC10_Ultra,Weakens Target,3x Weapon,WEAKEN_3x3`0.47500,Ballistic,WS,Predator Medium Auto Cannon,
+Predator AC F-Med 3x T7,7,3.85,0.1250,67 23 0.19186,1,88,7,61,264,21,183,3,0,175,650,67,1.6500,2632780,-5.00,1,0,0,FALSE,AC_Prd_Med,medium,Ballistic,AC,AC10,AC10,AC10_Ultra,Weakens Target,3x Weapon,WEAKEN_3x3`0.55000,Ballistic,WS,Predator Medium Auto Cannon,
+Predator AC F-Med 3x T8,8,4.28,0.1250,90 31 0.21575,1,92,8,73,276,24,219,3,0,175,700,76,1.7750,3837715,-6.00,1,0,0,FALSE,AC_Prd_Med,medium,Ballistic,AC,AC10,AC10,AC10_Ultra,Weakens Target,3x Weapon,WEAKEN_3x3`0.62500,Ballistic,WS,Predator Medium Auto Cannon,
 ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 Predator AC G-Hvy 3x T1,1,3.15,0.1250,6 0 0.12500,1,96,3,53,288,9,159,3,0,100,200,22,1.6500,112500,1.00,1,0,0,FALSE,AC_Prd_Hvy,close,Ballistic,AC,AC20,AC20,AC20_Ultra,Weakens Target,3x Weapon,WEAKEN_4x3`0.15000,Ballistic,WS,Predator Heavy Auto Cannon,weapon_ballistic`1`6
 Predator AC G-Hvy 3x T2,2,3.36,0.1250,9 1 0.13125,1,105,5,63,315,15,189,3,0,100,225,35,1.8625,158985,0.00,1,0,0,FALSE,AC_Prd_Hvy,close,Ballistic,AC,AC20,AC20,AC20_Ultra,Weakens Target,3x Weapon,WEAKEN_4x3`0.26250,Ballistic,WS,Predator Heavy Auto Cannon,weapon_ballistic`1`5
 Predator AC G-Hvy 3x T3,3,3.58,0.1250,17 4 0.14268,1,114,8,73,342,24,219,3,0,100,250,49,2.0750,375455,-1.00,1,0,0,FALSE,AC_Prd_Hvy,close,Ballistic,AC,AC20,AC20,AC20_Ultra,Weakens Target,3x Weapon,WEAKEN_4x3`0.37500,Ballistic,WS,Predator Heavy Auto Cannon,weapon_ballistic`1`4
 Predator AC G-Hvy 3x T4,4,3.79,0.1250,30 9 0.15748,1,123,10,84,369,30,252,3,0,100,275,62,2.2875,837120,-2.00,1,0,0,FALSE,AC_Prd_Hvy,close,Ballistic,AC,AC20,AC20,AC20_Ultra,Weakens Target,3x Weapon,WEAKEN_4x3`0.48750,Ballistic,WS,Predator Heavy Auto Cannon,weapon_ballistic_rare`1`3
 Predator AC G-Hvy 3x T5,5,4,0.1250,48 16 0.17500,1,132,12,96,396,36,288,3,0,100,300,75,2.5000,1600000,-3.00,1,0,0,FALSE,AC_Prd_Hvy,close,Ballistic,AC,AC20,AC20,AC20_Ultra,Weakens Target,3x Weapon,WEAKEN_4x3`0.60000,Ballistic,WS,Predator Heavy Auto Cannon,weapon_ballistic_rare`1`2
+Predator AC G-Hvy 3x T6,6,4.21,0.1250,72 25 0.19488,1,141,14,109,423,42,327,3,0,100,325,88,2.7125,2711055,-4.00,1,0,0,FALSE,AC_Prd_Hvy,close,Ballistic,AC,AC20,AC20,AC20_Ultra,Weakens Target,3x Weapon,WEAKEN_4x3`0.71250,Ballistic,WS,Predator Heavy Auto Cannon,
+Predator AC G-Hvy 3x T7,7,4.43,0.1250,101 36 0.21686,1,150,17,123,450,51,369,3,0,100,350,102,2.9250,4211570,-5.00,1,0,0,FALSE,AC_Prd_Hvy,close,Ballistic,AC,AC20,AC20,AC20_Ultra,Weakens Target,3x Weapon,WEAKEN_4x3`0.82500,Ballistic,WS,Predator Heavy Auto Cannon,
+Predator AC G-Hvy 3x T8,8,4.64,0.1250,135 49 0.24075,1,159,19,138,477,57,414,3,0,100,375,115,3.1375,6138820,-6.00,1,0,0,FALSE,AC_Prd_Hvy,close,Ballistic,AC,AC20,AC20,AC20_Ultra,Weakens Target,3x Weapon,WEAKEN_4x3`0.93750,Ballistic,WS,Predator Heavy Auto Cannon,
 ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 Predator AC H-Snp 3x T1,1,0,0.1250,3 0 0.08500,1,10,0,1,60,0,6,6,160,500,1200,14,0.6500,80000,1.00,1,0,0,FALSE,AC_Prd_Snp,extreme,Ballistic,AC,AC2,AC2,AC2_Ultra,Weakens Target,3x Weapon,WEAKEN_3x6`0.08333,Ballistic,WS,Predator Sniper Auto Cannon,weapon_ballistic`1`6
 Predator AC H-Snp 3x T2,2,0.66,0.1250,4 1 0.09000,1,12,1,1,72,6,6,6,160,500,1300,21,0.9875,109530,0.00,1,0,0,FALSE,AC_Prd_Snp,extreme,Ballistic,AC,AC2,AC2,AC2_Ultra,Weakens Target,3x Weapon,WEAKEN_3x6`0.10417,Ballistic,WS,Predator Sniper Auto Cannon,weapon_ballistic`1`5
 Predator AC H-Snp 3x T3,3,1.33,0.1250,8 3 0.09914,1,13,3,3,78,18,18,6,160,500,1400,27,1.3250,247055,-1.00,1,0,0,FALSE,AC_Prd_Snp,extreme,Ballistic,AC,AC2,AC2,AC2_Ultra,Weakens Target,3x Weapon,WEAKEN_3x6`0.12500,Ballistic,WS,Predator Sniper Auto Cannon,weapon_ballistic`1`4
 Predator AC H-Snp 3x T4,4,1.99,0.1250,15 7 0.11098,1,15,4,5,90,24,30,6,160,500,1500,34,1.6625,540345,-2.00,1,0,0,FALSE,AC_Prd_Snp,extreme,Ballistic,AC,AC2,AC2,AC2_Ultra,Weakens Target,3x Weapon,WEAKEN_3x6`0.14583,Ballistic,WS,Predator Sniper Auto Cannon,weapon_ballistic_rare`1`3
 Predator AC H-Snp 3x T5,5,2.65,0.1250,24 12 0.12500,1,16,5,7,96,30,42,6,160,500,1600,40,2.0000,1025000,-3.00,1,0,0,FALSE,AC_Prd_Snp,extreme,Ballistic,AC,AC2,AC2,AC2_Ultra,Weakens Target,3x Weapon,WEAKEN_3x6`0.16667,Ballistic,WS,Predator Sniper Auto Cannon,weapon_ballistic_rare`1`2
+Predator AC H-Snp 3x T6,6,3.31,0.1250,36 19 0.14090,1,18,6,11,108,36,66,6,160,500,1700,47,2.3375,1730845,-4.00,1,0,0,FALSE,AC_Prd_Snp,extreme,Ballistic,AC,AC2,AC2,AC2_Ultra,Weakens Target,3x Weapon,WEAKEN_3x6`0.18750,Ballistic,WS,Predator Sniper Auto Cannon,
+Predator AC H-Snp 3x T7,7,3.98,0.1250,50 27 0.15848,1,19,8,14,114,48,84,6,160,500,1800,53,2.6750,2684115,-5.00,1,0,0,FALSE,AC_Prd_Snp,extreme,Ballistic,AC,AC2,AC2,AC2_Ultra,Weakens Target,3x Weapon,WEAKEN_3x6`0.20833,Ballistic,WS,Predator Sniper Auto Cannon,
+Predator AC H-Snp 3x T8,8,4.64,0.1250,67 37 0.17760,1,21,9,18,126,54,108,6,160,500,1900,60,3.0125,3908485,-6.00,1,0,0,FALSE,AC_Prd_Snp,extreme,Ballistic,AC,AC2,AC2,AC2_Ultra,Weakens Target,3x Weapon,WEAKEN_3x6`0.22917,Ballistic,WS,Predator Sniper Auto Cannon,
 ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -108,6 +120,10 @@ Cripplefang RL T3 L4,3,4,0.0625,23 5 0.04790,1,7,0,0,70,0,0,10,90,250,250,106,0.
 Cripplefang RL T4 L4,4,4,0.0625,35 9 0.06226,1,7,0,0,70,0,0,10,90,275,275,130,0.9500,1494632,-0.25,1,1,1,TRUE,RL_Cripple,close,Missile,LRM,LRM20,lrm20,LRM20,Impairs Target,,STUN_2x10`0.71178 WEAKEN_2x15`0.67513 HEAT_DMG_2x15`16,Missile,WS,Cripplefang Rocket Launcher,weapon_rocket_rare`2`4
 Cripplefang RL T5 L4,5,4,0.0625,50 15 0.08000,1,8,0,0,80,0,0,10,90,300,300,160,1.2000,2325050,-1.00,1,1,1,TRUE,RL_Cripple,close,Missile,LRM,LRM20,lrm20,LRM20,Impairs Target,,STUN_2x10`0.66874 WEAKEN_2x15`0.74245 HEAT_DMG_2x15`20,Missile,WS,Cripplefang Rocket Launcher,weapon_rocket_rare`2`2
 ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Cripplefang RL T6 L4,6,4,0.0625,67 22 0.10076,1,9,0,0,90,0,0,10,90,325,325,195,1.4500,3297013,-1.75,1,1,1,TRUE,RL_Cripple,close,Missile,LRM,LRM20,lrm20,LRM20,Impairs Target,,STUN_2x10`0.62570 WEAKEN_2x15`0.80978 HEAT_DMG_2x15`24,Missile,WS,Cripplefang Rocket Launcher,
+Cripplefang RL T7 L4,7,4,0.0625,87 29 0.12430,1,10,0,0,100,0,0,10,90,350,350,235,1.7000,4399028,-2.50,1,1,1,TRUE,RL_Cripple,close,Missile,LRM,LRM20,lrm20,LRM20,Impairs Target,,STUN_2x10`0.58266 WEAKEN_2x15`0.87711 HEAT_DMG_2x15`28,Missile,WS,Cripplefang Rocket Launcher,
+Cripplefang RL T8 L4,8,4,0.0625,109 37 0.15043,1,10,0,0,100,0,0,10,90,375,375,279,1.9500,5622438,-3.25,1,1,1,TRUE,RL_Cripple,close,Missile,LRM,LRM20,lrm20,LRM20,Impairs Target,,STUN_2x10`0.53962 WEAKEN_2x15`0.94443 HEAT_DMG_2x15`32,Missile,WS,Cripplefang Rocket Launcher,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Rocket Launcher, Viper Two",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -136,6 +152,10 @@ Viper-2 RL T2 L4,2,4,0.0625,9 2 0.02763,1,30,0,8,300,0,80,10,0,120,195,27,1.1750
 Viper-2 RL T3 L4,3,4,0.0625,16 5 0.03311,1,35,0,9,350,0,90,10,0,120,210,43,1.4500,397916,0.00,1,0,1,FALSE,RL_Viper2,short,Missile,SRM,SRM6,srm6,SRM6,,,,Missile,WS,Viper-2 Rocket Launcher,weapon_rocket`2`5
 Viper-2 RL T4 L4,4,4,0.0625,27 9 0.04066,1,40,0,10,400,0,100,10,0,120,225,64,1.7250,582303,-1.00,1,0,1,FALSE,RL_Viper2,short,Missile,SRM,SRM6,srm6,SRM6,,,,Missile,WS,Viper-2 Rocket Launcher,weapon_rocket_rare`2`4
 Viper-2 RL T5 L4,5,4,0.0625,40 15 0.05000,1,45,0,12,450,0,120,10,0,120,240,90,2.0000,810020,-2.00,1,0,1,FALSE,RL_Viper2,short,Missile,SRM,SRM6,srm6,SRM6,,,,Missile,WS,Viper-2 Rocket Launcher,weapon_rocket_rare`2`2
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Viper-2 RL T6 L4,6,4,0.0625,55 22 0.06093,1,50,0,13,500,0,130,10,0,0,255,121,2.2750,1076551,-3.00,1,0,1,FALSE,RL_Viper2,short,Missile,SRM,SRM6,srm6,SRM6,,,,Missile,WS,Viper-2 Rocket Launcher,
+Viper-2 RL T7 L4,7,4,0.0625,73 29 0.07332,1,55,0,14,550,0,140,10,0,0,270,155,2.5500,1378746,-4.00,1,0,1,FALSE,RL_Viper2,short,Missile,SRM,SRM6,srm6,SRM6,,,,Missile,WS,Viper-2 Rocket Launcher,
+Viper-2 RL T8 L4,8,4,0.0625,92 37 0.08707,1,60,0,15,600,0,150,10,0,0,285,194,2.8250,1714229,-5.00,1,0,1,FALSE,RL_Viper2,short,Missile,SRM,SRM6,srm6,SRM6,,,,Missile,WS,Viper-2 Rocket Launcher,
 ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -166,6 +186,10 @@ Viper-9 RL T3 L4,3,4,0.0625,26 9 0.03311,1,11,0,3,220,0,60,20,120,320,1000,43,1.
 Viper-9 RL T4 L4,4,4,0.0625,41 14 0.04066,1,13,0,4,260,0,80,20,120,320,1100,64,1.7250,1213893,-1.00,1,0,1,TRUE,RL_Viper9,extreme,Missile,LRM,LRM20,lrm20,LRM20,,,,Missile,WS,Viper-9 Rocket Launcher,weapon_rocket_rare`2`4
 Viper-9 RL T5 L4,5,4,0.0625,60 20 0.05000,1,14,0,4,280,0,80,20,120,320,1200,90,2.0000,1625020,-2.00,1,0,1,TRUE,RL_Viper9,extreme,Missile,LRM,LRM20,lrm20,LRM20,,,,Missile,WS,Viper-9 Rocket Launcher,weapon_rocket_rare`2`2
 ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Viper-9 RL T6 L4,6,4,0.0625,82 27 0.06093,1,16,0,4,320,0,80,20,120,320,1300,121,2.2750,2106224,-3.00,1,0,1,TRUE,RL_Viper9,extreme,Missile,LRM,LRM20,lrm20,LRM20,,,,Missile,WS,Viper-9 Rocket Launcher,
+Viper-9 RL T7 L4,7,4,0.0625,107 35 0.07332,1,18,0,5,360,0,100,20,120,320,1400,155,2.5500,2651816,-4.00,1,0,1,TRUE,RL_Viper9,extreme,Missile,LRM,LRM20,lrm20,LRM20,,,,Missile,WS,Viper-9 Rocket Launcher,
+Viper-9 RL T8 L4,8,4,0.0625,134 44 0.08707,1,19,0,5,380,0,100,20,120,320,1500,194,2.8250,3257507,-5.00,1,0,1,TRUE,RL_Viper9,extreme,Missile,LRM,LRM20,lrm20,LRM20,,,,Missile,WS,Viper-9 Rocket Launcher,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Laser, Magi-Laser",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -194,18 +218,27 @@ Magi-Laser D-Light 3x T2,2,2,0.0000,1 0 0.02006,1,27,2,0,81,6,0,3,0,0,850,6,0.41
 Magi-Laser D-Light 3x T3,3,2,0.0000,3 0 0.03008,1,30,3,0,90,9,0,3,0,0,900,10,0.5750,127593,-2.00,1,0,0,FALSE,NotSet,extreme,Energy,Laser,SmallLaser,Laser,Laser_Small,3x Weapon,,,Energy,WS,Magical Tactical Combat Laser,weapon_energy_laser`1`4
 Magi-Laser D-Light 3x T4,4,2,0.0000,10 0 0.04392,1,33,4,0,99,12,0,3,0,0,950,16,0.7375,193242,-2.50,1,0,0,FALSE,NotSet,extreme,Energy,Laser,SmallLaser,Laser,Laser_Small,3x Weapon,,,Energy,WS,Magical Tactical Combat Laser,weapon_energy_laser_rare`1`3
 Magi-Laser D-Light 3x T5,5,2,0.0000,25 0 0.06100,1,36,5,0,108,15,0,3,0,0,1000,25,0.9000,285150,-3.00,1,0,0,FALSE,NotSet,extreme,Energy,Laser,SmallLaser,Laser,Laser_Small,3x Weapon,,,Energy,WS,Magical Tactical Combat Laser,weapon_energy_laser_rare`1`2
+Magi-Laser D-Light 3x T6,6,2,0.0000,52 0 0.08100,1,39,6,0,117,18,0,3,0,0,1050,36,1.0625,403317,-3.50,1,0,0,FALSE,NotSet,extreme,Energy,Laser,SmallLaser,Laser,Laser_Small,3x Weapon,,,Energy,WS,Magical Tactical Combat Laser,
+Magi-Laser D-Light 3x T7,7,2,0.0000,97 0 0.10367,1,42,7,0,126,21,0,3,0,0,1100,50,1.2250,547743,-4.00,1,0,0,FALSE,NotSet,extreme,Energy,Laser,SmallLaser,Laser,Laser_Small,3x Weapon,,,Energy,WS,Magical Tactical Combat Laser,
+Magi-Laser D-Light 3x T8,8,2,0.0000,165 0 0.12884,1,45,8,0,135,24,0,3,0,0,1150,66,1.3875,718431,-4.50,1,0,0,FALSE,NotSet,extreme,Energy,Laser,SmallLaser,Laser,Laser_Small,3x Weapon,,,Energy,WS,Magical Tactical Combat Laser,
 ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 Magi-Laser E-Medium 3x T1,1,0.825,0.0625,0 0 0.03125,1,50,4,0,150,12,0,3,0,0,360,10,0.8000,180750,-1.00,1,0,0,FALSE,NotSet,long,Energy,Laser,MediumLaser,Laser,Laser_Medium,3x Weapon,,,Energy,WS,Magical Tactical Combat Laser,weapon_energy_laser`1`6
 Magi-Laser E-Medium 3x T2,2,0.825,0.0625,2 1 0.04110,1,54,5,0,162,15,0,3,0,0,390,12,1.0750,235314,-1.50,1,0,0,FALSE,NotSet,long,Energy,Laser,MediumLaser,Laser,Laser_Medium,3x Weapon,,,Energy,WS,Magical Tactical Combat Laser,weapon_energy_laser`1`5
 Magi-Laser E-Medium 3x T3,3,0.825,0.0625,7 2 0.06164,1,58,6,0,174,18,0,3,0,0,420,18,1.3500,399000,-2.00,1,0,0,FALSE,NotSet,long,Energy,Laser,MediumLaser,Laser,Laser_Medium,3x Weapon,,,Energy,WS,Magical Tactical Combat Laser,weapon_energy_laser`1`4
 Magi-Laser E-Medium 3x T4,4,0.825,0.0625,20 4 0.08999,1,62,7,0,186,21,0,3,0,0,450,27,1.6250,671814,-2.50,1,0,0,FALSE,NotSet,long,Energy,Laser,MediumLaser,Laser,Laser_Medium,3x Weapon,,,Energy,WS,Magical Tactical Combat Laser,weapon_energy_laser_rare`1`3
 Magi-Laser E-Medium 3x T5,5,0.825,0.0625,48 6 0.12500,1,66,8,0,198,24,0,3,0,0,480,40,1.9000,1053750,-3.00,1,0,0,FALSE,NotSet,long,Energy,Laser,MediumLaser,Laser,Laser_Medium,3x Weapon,,,Energy,WS,Magical Tactical Combat Laser,weapon_energy_laser_rare`1`2
+Magi-Laser E-Medium 3x T6,6,0.825,0.0625,98 9 0.16598,1,70,9,0,210,27,0,3,0,0,510,57,2.1750,1544814,-3.50,1,0,0,FALSE,NotSet,long,Energy,Laser,MediumLaser,Laser,Laser_Medium,3x Weapon,,,Energy,WS,Magical Tactical Combat Laser,
+Magi-Laser E-Medium 3x T7,7,0.825,0.0625,180 12 0.21243,1,74,10,0,222,30,0,3,0,0,540,78,2.4500,2145000,-4.00,1,0,0,FALSE,NotSet,long,Energy,Laser,MediumLaser,Laser,Laser_Medium,3x Weapon,,,Energy,WS,Magical Tactical Combat Laser,
+Magi-Laser E-Medium 3x T8,8,0.825,0.0625,304 15 0.26401,1,78,11,0,234,33,0,3,0,0,570,102,2.7250,2854314,-4.50,1,0,0,FALSE,NotSet,long,Energy,Laser,MediumLaser,Laser,Laser_Medium,3x Weapon,,,Energy,WS,Magical Tactical Combat Laser,
 ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 Magi-Laser F-Heavy 3x T1,1,1.4,0.1250,0 0 0.05925,1,70,8,0,210,24,0,3,0,0,250,16,2.0000,570975,-1.00,1,0,0,FALSE,NotSet,medium,Energy,Laser,LargeLaser,Laser,Laser_Large,3x Weapon,,,Energy,WS,Magical Tactical Combat Laser,weapon_energy_laser`1`6
 Magi-Laser F-Heavy 3x T2,2,1.4,0.1250,3 2 0.07793,1,75,9,0,225,27,0,3,0,0,275,19,2.7500,713718,-1.50,1,0,0,FALSE,NotSet,medium,Energy,Laser,LargeLaser,Laser,Laser_Large,3x Weapon,,,Energy,WS,Magical Tactical Combat Laser,weapon_energy_laser`1`5
 Magi-Laser F-Heavy 3x T3,3,1.4,0.1250,14 5 0.11688,1,80,10,0,240,30,0,3,0,0,300,28,3.5000,1141950,-2.00,1,0,0,FALSE,NotSet,medium,Energy,Laser,LargeLaser,Laser,Laser_Large,3x Weapon,,,Energy,WS,Magical Tactical Combat Laser,weapon_energy_laser`1`4
 Magi-Laser F-Heavy 3x T4,4,1.4,0.1250,41 9 0.17062,1,85,11,0,255,33,0,3,0,0,325,44,4.2500,1855668,-2.50,1,0,0,FALSE,NotSet,medium,Energy,Laser,LargeLaser,Laser,Laser_Large,3x Weapon,,,Energy,WS,Magical Tactical Combat Laser,weapon_energy_laser_rare`1`3
 Magi-Laser F-Heavy 3x T5,5,1.4,0.1250,98 15 0.23700,1,90,12,0,270,36,0,3,0,0,350,65,5.0000,2854875,-3.00,1,0,0,FALSE,NotSet,medium,Energy,Laser,LargeLaser,Laser,Laser_Large,3x Weapon,,,Energy,WS,Magical Tactical Combat Laser,weapon_energy_laser_rare`1`2
+Magi-Laser F-Heavy 3x T6,6,1.4,0.1250,200 22 0.31469,1,95,13,0,285,39,0,3,0,0,375,93,5.7500,4139568,-3.50,1,0,0,FALSE,NotSet,medium,Energy,Laser,LargeLaser,Laser,Laser_Large,3x Weapon,,,Energy,WS,Magical Tactical Combat Laser,
+Magi-Laser F-Heavy 3x T7,7,1.4,0.1250,366 29 0.40277,1,100,14,0,300,42,0,3,0,0,400,126,6.5000,5709750,-4.00,1,0,0,FALSE,NotSet,medium,Energy,Laser,LargeLaser,Laser,Laser_Large,3x Weapon,,,Energy,WS,Magical Tactical Combat Laser,
+Magi-Laser F-Heavy 3x T8,8,1.4,0.1250,618 37 0.50056,1,105,15,0,315,45,0,3,0,0,425,166,7.2500,7565418,-4.50,1,0,0,FALSE,NotSet,medium,Energy,Laser,LargeLaser,Laser,Laser_Large,3x Weapon,,,Energy,WS,Magical Tactical Combat Laser,
 ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -284,3 +317,6 @@ Defender AC T2,2,,0.0625,1 0 0.00625,1,42,0,0,42,0,0,1,0,0,350,3,0.6000,6277,0,5
 Defender AC T3,3,,0.0625,3 0 0.01768,1,48,0,0,48,0,0,1,0,0,400,4,0.7000,10028,0,5,0,0,FALSE,DF_AC,medium,Support,AC,AC5,AC5,AC5_Ultra,,,,Support,WS,Enforcer Ultra-Kinetic Machine Gun,weapon_ballistic`1`5
 Defender AC T4,4,,0.0625,7 0 0.03248,1,54,0,0,54,0,0,1,0,0,450,5,0.8000,16289,0,5,0,0,FALSE,DF_AC,medium,Support,AC,AC5,AC5,AC5_Ultra,,,,Support,WS,Enforcer Ultra-Kinetic Machine Gun,weapon_ballistic_rare`1`4
 Defender AC T5,5,,0.0625,12 0 0.05000,1,60,0,0,60,0,0,1,0,0,500,6,0.9000,25050,0,5,0,0,FALSE,DF_AC,medium,Support,AC,AC5,AC5,AC5_Ultra,,,,Support,WS,Enforcer Ultra-Kinetic Machine Gun,weapon_ballistic_rare`1`3
+Defender AC T6,6,,0.0625,19 0 0.06988,1,66,0,0,66,0,0,1,0,0,550,7,1.0000,36314,0,5,0,0,FALSE,DF_AC,medium,Support,AC,AC5,AC5,AC5_Ultra,,,,Support,WS,Enforcer Ultra-Kinetic Machine Gun,
+Defender AC T7,7,,0.0625,27 0 0.09186,1,72,0,0,72,0,0,1,0,0,600,8,1.1000,50088,0,5,0,0,FALSE,DF_AC,medium,Support,AC,AC5,AC5,AC5_Ultra,,,,Support,WS,Enforcer Ultra-Kinetic Machine Gun,
+Defender AC T8,8,,0.0625,37 0 0.11575,1,78,0,0,78,0,0,1,0,0,650,9,1.2000,66352,0,5,0,0,FALSE,DF_AC,medium,Support,AC,AC5,AC5,AC5_Ultra,,,,Support,WS,Enforcer Ultra-Kinetic Machine Gun,

@@ -1,6 +1,6 @@
 process.js, started:
-Seconds: 155,175, Nanoseconds: 156,914,500
-Tue Nov 17 2026 13:29:34 GMT-0500 (Eastern Standard Time)
+Seconds: 328,097, Nanoseconds: 570,201,500
+Mon Nov 30 2026 13:15:03 GMT-0500 (Eastern Standard Time)
 
 Cleaning folder: "../ammunitionBox/generated/"...
 Cleaning folder: "../ammunitionBox/game/"...
@@ -232,6 +232,12 @@ Wrote file: ..\weapon\game\Weapon_Predator_AC_E-Lgt_3x_T4.json
 Wrote file: ..\weapon\skirmish\Weapon_Predator_AC_E-Lgt_3x_T4_skirmish.json
 Wrote file: ..\weapon\game\Weapon_Predator_AC_E-Lgt_3x_T5.json
 Wrote file: ..\weapon\skirmish\Weapon_Predator_AC_E-Lgt_3x_T5_skirmish.json
+Wrote file: ..\weapon\game\Weapon_Predator_AC_E-Lgt_3x_T6.json
+Wrote file: ..\weapon\skirmish\Weapon_Predator_AC_E-Lgt_3x_T6_skirmish.json
+Wrote file: ..\weapon\game\Weapon_Predator_AC_E-Lgt_3x_T7.json
+Wrote file: ..\weapon\skirmish\Weapon_Predator_AC_E-Lgt_3x_T7_skirmish.json
+Wrote file: ..\weapon\game\Weapon_Predator_AC_E-Lgt_3x_T8.json
+Wrote file: ..\weapon\skirmish\Weapon_Predator_AC_E-Lgt_3x_T8_skirmish.json
 
 Wrote file: ..\weapon\game\Weapon_Predator_AC_F-Med_3x_T1.json
 Wrote file: ..\weapon\skirmish\Weapon_Predator_AC_F-Med_3x_T1_skirmish.json
@@ -243,6 +249,12 @@ Wrote file: ..\weapon\game\Weapon_Predator_AC_F-Med_3x_T4.json
 Wrote file: ..\weapon\skirmish\Weapon_Predator_AC_F-Med_3x_T4_skirmish.json
 Wrote file: ..\weapon\game\Weapon_Predator_AC_F-Med_3x_T5.json
 Wrote file: ..\weapon\skirmish\Weapon_Predator_AC_F-Med_3x_T5_skirmish.json
+Wrote file: ..\weapon\game\Weapon_Predator_AC_F-Med_3x_T6.json
+Wrote file: ..\weapon\skirmish\Weapon_Predator_AC_F-Med_3x_T6_skirmish.json
+Wrote file: ..\weapon\game\Weapon_Predator_AC_F-Med_3x_T7.json
+Wrote file: ..\weapon\skirmish\Weapon_Predator_AC_F-Med_3x_T7_skirmish.json
+Wrote file: ..\weapon\game\Weapon_Predator_AC_F-Med_3x_T8.json
+Wrote file: ..\weapon\skirmish\Weapon_Predator_AC_F-Med_3x_T8_skirmish.json
 
 Wrote file: ..\weapon\game\Weapon_Predator_AC_G-Hvy_3x_T1.json
 Wrote file: ..\weapon\skirmish\Weapon_Predator_AC_G-Hvy_3x_T1_skirmish.json
@@ -254,6 +266,12 @@ Wrote file: ..\weapon\game\Weapon_Predator_AC_G-Hvy_3x_T4.json
 Wrote file: ..\weapon\skirmish\Weapon_Predator_AC_G-Hvy_3x_T4_skirmish.json
 Wrote file: ..\weapon\game\Weapon_Predator_AC_G-Hvy_3x_T5.json
 Wrote file: ..\weapon\skirmish\Weapon_Predator_AC_G-Hvy_3x_T5_skirmish.json
+Wrote file: ..\weapon\game\Weapon_Predator_AC_G-Hvy_3x_T6.json
+Wrote file: ..\weapon\skirmish\Weapon_Predator_AC_G-Hvy_3x_T6_skirmish.json
+Wrote file: ..\weapon\game\Weapon_Predator_AC_G-Hvy_3x_T7.json
+Wrote file: ..\weapon\skirmish\Weapon_Predator_AC_G-Hvy_3x_T7_skirmish.json
+Wrote file: ..\weapon\game\Weapon_Predator_AC_G-Hvy_3x_T8.json
+Wrote file: ..\weapon\skirmish\Weapon_Predator_AC_G-Hvy_3x_T8_skirmish.json
 
 Wrote file: ..\weapon\game\Weapon_Predator_AC_H-Snp_3x_T1.json
 Wrote file: ..\weapon\skirmish\Weapon_Predator_AC_H-Snp_3x_T1_skirmish.json
@@ -265,6 +283,12 @@ Wrote file: ..\weapon\game\Weapon_Predator_AC_H-Snp_3x_T4.json
 Wrote file: ..\weapon\skirmish\Weapon_Predator_AC_H-Snp_3x_T4_skirmish.json
 Wrote file: ..\weapon\game\Weapon_Predator_AC_H-Snp_3x_T5.json
 Wrote file: ..\weapon\skirmish\Weapon_Predator_AC_H-Snp_3x_T5_skirmish.json
+Wrote file: ..\weapon\game\Weapon_Predator_AC_H-Snp_3x_T6.json
+Wrote file: ..\weapon\skirmish\Weapon_Predator_AC_H-Snp_3x_T6_skirmish.json
+Wrote file: ..\weapon\game\Weapon_Predator_AC_H-Snp_3x_T7.json
+Wrote file: ..\weapon\skirmish\Weapon_Predator_AC_H-Snp_3x_T7_skirmish.json
+Wrote file: ..\weapon\game\Weapon_Predator_AC_H-Snp_3x_T8.json
+Wrote file: ..\weapon\skirmish\Weapon_Predator_AC_H-Snp_3x_T8_skirmish.json
 
 Wrote file: ..\weapon\game\Weapon_Ion_Magi-AC_A-Light_1x_T1.json
 Wrote file: ..\weapon\skirmish\Weapon_Ion_Magi-AC_A-Light_1x_T1_skirmish.json
@@ -354,6 +378,13 @@ Wrote file: ..\weapon\skirmish\Weapon_Cripplefang_RL_T4_L4_skirmish.json
 Wrote file: ..\weapon\game\Weapon_Cripplefang_RL_T5_L4.json
 Wrote file: ..\weapon\skirmish\Weapon_Cripplefang_RL_T5_L4_skirmish.json
 
+Wrote file: ..\weapon\game\Weapon_Cripplefang_RL_T6_L4.json
+Wrote file: ..\weapon\skirmish\Weapon_Cripplefang_RL_T6_L4_skirmish.json
+Wrote file: ..\weapon\game\Weapon_Cripplefang_RL_T7_L4.json
+Wrote file: ..\weapon\skirmish\Weapon_Cripplefang_RL_T7_L4_skirmish.json
+Wrote file: ..\weapon\game\Weapon_Cripplefang_RL_T8_L4.json
+Wrote file: ..\weapon\skirmish\Weapon_Cripplefang_RL_T8_L4_skirmish.json
+
 Wrote file: ..\weapon\game\Weapon_Viper-2_RL_T1_L1.json
 Wrote file: ..\weapon\skirmish\Weapon_Viper-2_RL_T1_L1_skirmish.json
 Wrote file: ..\weapon\game\Weapon_Viper-2_RL_T2_L1.json
@@ -397,6 +428,13 @@ Wrote file: ..\weapon\game\Weapon_Viper-2_RL_T4_L4.json
 Wrote file: ..\weapon\skirmish\Weapon_Viper-2_RL_T4_L4_skirmish.json
 Wrote file: ..\weapon\game\Weapon_Viper-2_RL_T5_L4.json
 Wrote file: ..\weapon\skirmish\Weapon_Viper-2_RL_T5_L4_skirmish.json
+
+Wrote file: ..\weapon\game\Weapon_Viper-2_RL_T6_L4.json
+Wrote file: ..\weapon\skirmish\Weapon_Viper-2_RL_T6_L4_skirmish.json
+Wrote file: ..\weapon\game\Weapon_Viper-2_RL_T7_L4.json
+Wrote file: ..\weapon\skirmish\Weapon_Viper-2_RL_T7_L4_skirmish.json
+Wrote file: ..\weapon\game\Weapon_Viper-2_RL_T8_L4.json
+Wrote file: ..\weapon\skirmish\Weapon_Viper-2_RL_T8_L4_skirmish.json
 
 Wrote file: ..\weapon\game\Weapon_Viper-9_RL_T1_L1.json
 Wrote file: ..\weapon\skirmish\Weapon_Viper-9_RL_T1_L1_skirmish.json
@@ -442,6 +480,13 @@ Wrote file: ..\weapon\skirmish\Weapon_Viper-9_RL_T4_L4_skirmish.json
 Wrote file: ..\weapon\game\Weapon_Viper-9_RL_T5_L4.json
 Wrote file: ..\weapon\skirmish\Weapon_Viper-9_RL_T5_L4_skirmish.json
 
+Wrote file: ..\weapon\game\Weapon_Viper-9_RL_T6_L4.json
+Wrote file: ..\weapon\skirmish\Weapon_Viper-9_RL_T6_L4_skirmish.json
+Wrote file: ..\weapon\game\Weapon_Viper-9_RL_T7_L4.json
+Wrote file: ..\weapon\skirmish\Weapon_Viper-9_RL_T7_L4_skirmish.json
+Wrote file: ..\weapon\game\Weapon_Viper-9_RL_T8_L4.json
+Wrote file: ..\weapon\skirmish\Weapon_Viper-9_RL_T8_L4_skirmish.json
+
 Wrote file: ..\weapon\game\Weapon_Magi-Laser_A-Light_1x_T1.json
 Wrote file: ..\weapon\skirmish\Weapon_Magi-Laser_A-Light_1x_T1_skirmish.json
 Wrote file: ..\weapon\game\Weapon_Magi-Laser_A-Light_1x_T2.json
@@ -485,6 +530,12 @@ Wrote file: ..\weapon\game\Weapon_Magi-Laser_D-Light_3x_T4.json
 Wrote file: ..\weapon\skirmish\Weapon_Magi-Laser_D-Light_3x_T4_skirmish.json
 Wrote file: ..\weapon\game\Weapon_Magi-Laser_D-Light_3x_T5.json
 Wrote file: ..\weapon\skirmish\Weapon_Magi-Laser_D-Light_3x_T5_skirmish.json
+Wrote file: ..\weapon\game\Weapon_Magi-Laser_D-Light_3x_T6.json
+Wrote file: ..\weapon\skirmish\Weapon_Magi-Laser_D-Light_3x_T6_skirmish.json
+Wrote file: ..\weapon\game\Weapon_Magi-Laser_D-Light_3x_T7.json
+Wrote file: ..\weapon\skirmish\Weapon_Magi-Laser_D-Light_3x_T7_skirmish.json
+Wrote file: ..\weapon\game\Weapon_Magi-Laser_D-Light_3x_T8.json
+Wrote file: ..\weapon\skirmish\Weapon_Magi-Laser_D-Light_3x_T8_skirmish.json
 
 Wrote file: ..\weapon\game\Weapon_Magi-Laser_E-Medium_3x_T1.json
 Wrote file: ..\weapon\skirmish\Weapon_Magi-Laser_E-Medium_3x_T1_skirmish.json
@@ -496,6 +547,12 @@ Wrote file: ..\weapon\game\Weapon_Magi-Laser_E-Medium_3x_T4.json
 Wrote file: ..\weapon\skirmish\Weapon_Magi-Laser_E-Medium_3x_T4_skirmish.json
 Wrote file: ..\weapon\game\Weapon_Magi-Laser_E-Medium_3x_T5.json
 Wrote file: ..\weapon\skirmish\Weapon_Magi-Laser_E-Medium_3x_T5_skirmish.json
+Wrote file: ..\weapon\game\Weapon_Magi-Laser_E-Medium_3x_T6.json
+Wrote file: ..\weapon\skirmish\Weapon_Magi-Laser_E-Medium_3x_T6_skirmish.json
+Wrote file: ..\weapon\game\Weapon_Magi-Laser_E-Medium_3x_T7.json
+Wrote file: ..\weapon\skirmish\Weapon_Magi-Laser_E-Medium_3x_T7_skirmish.json
+Wrote file: ..\weapon\game\Weapon_Magi-Laser_E-Medium_3x_T8.json
+Wrote file: ..\weapon\skirmish\Weapon_Magi-Laser_E-Medium_3x_T8_skirmish.json
 
 Wrote file: ..\weapon\game\Weapon_Magi-Laser_F-Heavy_3x_T1.json
 Wrote file: ..\weapon\skirmish\Weapon_Magi-Laser_F-Heavy_3x_T1_skirmish.json
@@ -507,6 +564,12 @@ Wrote file: ..\weapon\game\Weapon_Magi-Laser_F-Heavy_3x_T4.json
 Wrote file: ..\weapon\skirmish\Weapon_Magi-Laser_F-Heavy_3x_T4_skirmish.json
 Wrote file: ..\weapon\game\Weapon_Magi-Laser_F-Heavy_3x_T5.json
 Wrote file: ..\weapon\skirmish\Weapon_Magi-Laser_F-Heavy_3x_T5_skirmish.json
+Wrote file: ..\weapon\game\Weapon_Magi-Laser_F-Heavy_3x_T6.json
+Wrote file: ..\weapon\skirmish\Weapon_Magi-Laser_F-Heavy_3x_T6_skirmish.json
+Wrote file: ..\weapon\game\Weapon_Magi-Laser_F-Heavy_3x_T7.json
+Wrote file: ..\weapon\skirmish\Weapon_Magi-Laser_F-Heavy_3x_T7_skirmish.json
+Wrote file: ..\weapon\game\Weapon_Magi-Laser_F-Heavy_3x_T8.json
+Wrote file: ..\weapon\skirmish\Weapon_Magi-Laser_F-Heavy_3x_T8_skirmish.json
 
 Wrote file: ..\weapon\game\Weapon_Breaker_Cannon_A-Light_T1.json
 Wrote file: ..\weapon\skirmish\Weapon_Breaker_Cannon_A-Light_T1_skirmish.json
@@ -595,6 +658,12 @@ Wrote file: ..\weapon\game\Weapon_Defender_AC_T4.json
 Wrote file: ..\weapon\skirmish\Weapon_Defender_AC_T4_skirmish.json
 Wrote file: ..\weapon\game\Weapon_Defender_AC_T5.json
 Wrote file: ..\weapon\skirmish\Weapon_Defender_AC_T5_skirmish.json
+Wrote file: ..\weapon\game\Weapon_Defender_AC_T6.json
+Wrote file: ..\weapon\skirmish\Weapon_Defender_AC_T6_skirmish.json
+Wrote file: ..\weapon\game\Weapon_Defender_AC_T7.json
+Wrote file: ..\weapon\skirmish\Weapon_Defender_AC_T7_skirmish.json
+Wrote file: ..\weapon\game\Weapon_Defender_AC_T8.json
+Wrote file: ..\weapon\skirmish\Weapon_Defender_AC_T8_skirmish.json
 
 Wrote file: ..\upgrades\game\Gear_Engine_Upgrade_A_Basic_T1.json
 Wrote file: ..\upgrades\skirmish\Gear_Engine_Upgrade_A_Basic_T1_skirmish.json
@@ -1333,9 +1402,9 @@ Total incomplete pilots (no file written) or errors: 23
 
 
 process.js, completed:
-Seconds: 155,175, Nanoseconds: 993,963,800
-Tue Nov 17 2026 13:29:35 GMT-0500 (Eastern Standard Time)
+Seconds: 328,098, Nanoseconds: 342,226,100
+Mon Nov 30 2026 13:15:04 GMT-0500 (Eastern Standard Time)
 Writing output to log file: "process js log.txt"...
-Elapsed program run-time, Seconds: 0, Nanoseconds: 837,049,300
+Elapsed program run-time, Seconds: 0, Nanoseconds: 772,024,600
 
 
